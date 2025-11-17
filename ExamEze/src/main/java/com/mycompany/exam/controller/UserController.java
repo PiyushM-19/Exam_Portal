@@ -40,7 +40,7 @@ public class UserController {
 	@DeleteMapping(value = "/admin/user/bulk-delete")
 	public String bulkDeleteUser(@RequestParam("uIds") Integer[] userIds) {
 		userService.bulkDelete(userIds);
-		System.out.println("he");
+		System.out.println("hello");
 		return "User Deleted sucessfully.";
 
 
